@@ -1,0 +1,99 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Visual Regression & Component Token Suite (visualRegression) > maintains consistent semantic color tokens across Badge variants 1`] = `
+<div>
+  <span
+    class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider bg-emerald-50 text-emerald-700 border-emerald-200"
+  >
+    Paid
+  </span>
+  <span
+    class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider bg-amber-50 text-amber-700 border-amber-200"
+  >
+    Partial
+  </span>
+  <span
+    class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider bg-rose-50 text-rose-700 border-rose-200"
+  >
+    Overdue
+  </span>
+  <span
+    class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider bg-slate-100 text-slate-700 border-slate-200"
+  >
+    Draft
+  </span>
+</div>
+`;
+
+exports[`Visual Regression & Component Token Suite (visualRegression) > maintains consistent visual styling tokens across Button variants and sizes 1`] = `
+<div>
+  <button
+    class="inline-flex items-center justify-center font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 disabled:opacity-50 disabled:pointer-events-none rounded-lg select-none bg-indigo-600 text-white hover:bg-indigo-700 active:bg-indigo-800 shadow-sm text-sm px-3.5 py-2 h-9 gap-2"
+  >
+    Primary
+  </button>
+  <button
+    class="inline-flex items-center justify-center font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 disabled:opacity-50 disabled:pointer-events-none rounded-lg select-none bg-rose-600 text-white hover:bg-rose-700 active:bg-rose-800 shadow-sm text-xs px-2.5 py-1.5 h-8 gap-1.5"
+  >
+    Danger
+  </button>
+  <button
+    class="inline-flex items-center justify-center font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 disabled:opacity-50 disabled:pointer-events-none rounded-lg select-none border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 active:bg-slate-100 text-base px-5 py-2.5 h-11 gap-2.5"
+  >
+    Outline
+  </button>
+</div>
+`;
+
+exports[`Visual Regression & Component Token Suite (visualRegression) > renders EmptyState dashed container, icon badge, and optional CTA button consistently 1`] = `
+<div
+  class="flex flex-col items-center justify-center p-12 text-center border-2 border-dashed border-slate-200 rounded-2xl bg-slate-50/50"
+>
+  <div
+    class="w-12 h-12 rounded-xl bg-indigo-50 border border-indigo-100 flex items-center justify-center text-indigo-600 mb-3.5"
+  >
+    <svg
+      class="lucide lucide-users w-6 h-6"
+      fill="none"
+      height="24"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      viewBox="0 0 24 24"
+      width="24"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"
+      />
+      <circle
+        cx="9"
+        cy="7"
+        r="4"
+      />
+      <path
+        d="M22 21v-2a4 4 0 0 0-3-3.87"
+      />
+      <path
+        d="M16 3.13a4 4 0 0 1 0 7.75"
+      />
+    </svg>
+  </div>
+  <h3
+    class="text-base font-semibold text-slate-800"
+  >
+    No customers yet
+  </h3>
+  <p
+    class="text-xs text-slate-500 max-w-sm mt-1 mb-5"
+  >
+    Add your first customer to begin tracking.
+  </p>
+  <button
+    class="inline-flex items-center justify-center font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 disabled:opacity-50 disabled:pointer-events-none rounded-lg select-none bg-indigo-600 text-white hover:bg-indigo-700 active:bg-indigo-800 shadow-sm text-xs px-2.5 py-1.5 h-8 gap-1.5"
+  >
+    Add Customer
+  </button>
+</div>
+`;
