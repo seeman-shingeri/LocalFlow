@@ -21,7 +21,7 @@
 | `2026-12-11` | `2 / 2` | `d238a88`, `bd432de` | Verified |
 | `2026-12-12` | `2 / 2` | `5e98ffd`, `248fa24` | Verified |
 | `2026-12-13` | `2 / 2` | `6fb06a3`, `0be5fda` | Verified |
-| `2026-12-14` | `2 / 2` | `4a4fd88`, `pending` | In Progress |
+| `2026-12-14` | `2 / 2` | `4a4fd88`, `ec68de1` | Verified |
 
 ---
 
@@ -48,7 +48,7 @@
 | 17 | Security Headers Audit | Completed | 3 passed | `6fb06a3` | Verified |
 | 18 | Authentication Flow Monitoring | Completed | 3 passed | `0be5fda` | Verified |
 | 19 | Permission Change Audit | Completed | 4 passed | `4a4fd88` | Verified |
-| 20 | Sensitive Information Scanner | Completed | 3 passed | `pending` | Pending |
+| 20 | Sensitive Information Scanner | Completed | 3 passed | `ec68de1` | Verified |
 | 21 | Backup Recovery Drill | Pending | — | — | — |
 | 22 | API Timeout Management | Pending | — | — | — |
 | 23 | Webhook & Event Signature Verifier *(replaces duplicate Idempotency Protection)* | Pending | — | — | — |
